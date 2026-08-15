@@ -7,6 +7,7 @@
 | 插件 | 来源 | 作用 |
 |---|---|---|
 | `dsh-better-sidebar` | npm `0.10.2` | 增强侧边栏 |
+| `dsh-left-sidebar-collapse` | **你自研，GitHub** `condaThinker/dsh-left-sidebar-collapse` | 选择会话时自动/全量折叠左侧边栏 |
 | `dsh-hashline-edit-pro` | GitHub `sleepinginsummer/dsh-hashline-edit-pro` | 哈希锚点读改写文件 |
 | `@dingyi222666/dsh-session-notification` | npm `^0.1.1` | 会话通知 |
 | `@liustack/modlens` | npm `^3.16.1` | 模型透镜 |
