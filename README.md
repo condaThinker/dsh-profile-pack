@@ -29,6 +29,8 @@ dsh-profile-pack/
 └── README.md
 ```
 
+> **关于 DSH 框架层**：`dsh-base` 与 `dsh-web-app` 是 DSH 自带的框架层，由 `dsh` 初始化 profile 时自动补上，**不属于要随包分发的插件**，因此未写进本文档的 `package.json`。新机器安装时仍会自动补齐这两层。
+
 ## 在新电脑上一键部署
 
 ```bash

@@ -15,8 +15,6 @@
   "dsh": {
     "profile": {
       "bundles": [
-        "@deepseek-ai/dsh-base",
-        "@deepseek-ai/dsh-web-app",
         "dsh-better-sidebar",
         "dsh-hashline-edit-pro",
         "@dingyi222666/dsh-session-notification",
