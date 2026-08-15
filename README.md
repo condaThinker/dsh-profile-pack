@@ -12,9 +12,7 @@
 | `@dingyi222666/dsh-session-notification` | npm `^0.1.1` | 会话通知 |
 | `@liustack/modlens` | npm `^3.16.1` | 模型透镜 |
 | `@liustack/modsearch` | npm `^5.4.1` | 模型搜索 |
-| `@sanqi-normal/dsh-webui-market-plugin` | npm `^0.1.2` | Web UI 市场插件 |
 | `@nanmicoder/dsh-auto-mode` | npm `^0.1.1` | 自动模式 |
-| `dsh-image-inline` | **你自研，GitHub** `condaThinker/dsh-image-inline` | 把图片内联渲染进聊天流 |
 
 > **MCP 说明**：你原来在 `cordis.patch.yml` 里配的本地 `paper-search` MCP（`@deepseek-ai/dsh-mcp-client`）**不随包分发**——它依赖机器本地的二进制和绝对路径。各机器需自行安装 MCP 并选配（见 `cordis.patch.yml` 顶部的注释模板）。
 
