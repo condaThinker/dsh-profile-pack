@@ -1,0 +1,27 @@
+# dsh-profile-web-pack — portable patch layer for the web profile.
+#
+# This is applied AFTER every bundle layer, and wins over them.
+#
+# NOTE (MCP not shipped): your `paper-search` MCP is intentionally NOT part of
+# this pack, because it depends on a machine-local binary and absolute path:
+#   source: @deepseek-ai/dsh-mcp-client  (transport: stdio, local command)
+#   command: /absolute/path/to/paper-search-mcp
+# Each machine must configure and install that MCP separately. On a fresh
+# machine, install the MCP server binary first, then add a patch entry such as:
+#
+# - insert:
+#     - id: mcp-paper-search
+#       name: '@deepseek-ai/dsh-mcp-client'
+#       config:
+#         serverName: paper_search
+#         transport: stdio
+#         command: /your/machine/path/to/paper-search-mcp
+#         # env:
+#         #   CORE_API_KEY: ''
+#         #   DOAJ_API_KEY: ''
+#         #   PAPER_SEARCH_MCP_UNPAYWALL_EMAIL: 'you@example.com'
+#         #   PAPER_SEARCH_MCP_UNPAYWALL_PASSWORD: ''
+#
+# The composable tree is: bundle layers -> this cordis.patch.yml -> any --patch
+# overlays. Keep this list a top-level YAML array. Empty = nothing extra.
+[]

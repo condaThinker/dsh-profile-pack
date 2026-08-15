@@ -1,0 +1,17 @@
+packages:
+  - .
+
+nodeLinker: hoisted
+autoInstallPeers: false
+
+allowBuilds:
+  node-pty: true
+  protobufjs: true
+
+minimumReleaseAgeExclude:
+  - dsh-better-sidebar@0.10.2
+  - '@dingyi222666/dsh-session-notification@0.1.1'
+  - '@liustack/modlens@3.16.1'
+  - '@liustack/modsearch@5.4.1'
+  - '@sanqi-normal/dsh-webui-market-plugin@0.1.2'
+  - '@nanmicoder/dsh-auto-mode@0.1.1'

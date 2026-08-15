@@ -1,0 +1,31 @@
+{
+  "name": "dsh-profile-web-pack",
+  "private": true,
+  "description": "Reproducible DSH web profile plugin pack — install your full plugin set on any machine in one command.",
+  "dependencies": {
+    "@dingyi222666/dsh-session-notification": "^0.1.1",
+    "@liustack/modlens": "^3.16.1",
+    "@liustack/modsearch": "^5.4.1",
+    "@nanmicoder/dsh-auto-mode": "^0.1.1",
+    "@sanqi-normal/dsh-webui-market-plugin": "^0.1.2",
+    "dsh-better-sidebar": "0.10.2",
+    "dsh-hashline-edit-pro": "github:sleepinginsummer/dsh-hashline-edit-pro",
+    "dsh-image-inline": "github:condaThinker/dsh-image-inline"
+  },
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-web-app",
+        "dsh-better-sidebar",
+        "dsh-hashline-edit-pro",
+        "@dingyi222666/dsh-session-notification",
+        "@liustack/modlens",
+        "dsh-image-inline",
+        "@liustack/modsearch",
+        "@sanqi-normal/dsh-webui-market-plugin",
+        "@nanmicoder/dsh-auto-mode"
+      ]
+    }
+  }
+}
